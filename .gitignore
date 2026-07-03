@@ -1,0 +1,38 @@
+# Course spec — not for learners
+docs/
+
+# Environment
+.env
+*.env
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# uv
+.uv/
+
+# Google Cloud credentials
+application_default_credentials.json
+service-account*.json
+*-credentials.json
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
